@@ -1,8 +1,8 @@
 # Campus Course & Records Manager (CCRM)
 
-> **Name:** Rohan Rathi
+> **Name:** Uday Rathi
 >
-> **Registration Number:** 24BCE10063
+> **Registration Number:** 24BHI10057
 >
 > ---
 
@@ -144,5 +144,5 @@ Success: Student Jean Grey enrolled in Intro to Programming.
 
 ## 7. GitHub Repository URL:
 
-> https://github.com/RohanRathi2006/Campus-Course-Records-Manager-CCRM-.git
-> ---
+> https://github.com/UdayRathi-20/CCRM.git
+
